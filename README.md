@@ -75,11 +75,6 @@
 
 ---
 
-### Stats
-
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xboard&theme=default&exclude_repo=xboard,xboard.github.io&hide=css,html,jupyter%20notebook)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Github stats](https://github-readme-stats.vercel.app/api?username=xboard&theme=default&count_private=true&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
 
 [![StackExchange profile](https://stackexchange.com/users/flair/223744.png?theme=clean#gh-dark-mode-only)](https://stackexchange.com/users/223744#gh-dark-mode-only)
 [![StackExchange profile](https://stackexchange.com/users/flair/223744.png?theme=dark#gh-light-mode-only)](https://stackexchange.com/users/223744#gh-light-mode-only)
