@@ -16,4 +16,4 @@ jobs:
         with:
           feed_list: |
             https://www.xboard.dev/index.xml
-            https://xboard.github.io/feed.xml
+#             https://xboard.github.io/feed.xml
