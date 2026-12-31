@@ -12,11 +12,11 @@
 ### Blog posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Brasil em 2027: o que o Focus sinaliza para a economia e os investimentos](https://xboard.github.io/brasil-perspectivas-economicas-2027)
 - [[Teste] Um guia prático de Jekyll 3.9: do primeiro arquivo ao site publicado](https://xboard.github.io/guia-pratico-jekyll-3-9)
 - [Tip: set depends_on_past=True in Airflow when creating a forecasting model pipeline](https://www.xboard.dev/posts/2023_07_27_tip_set_dependsonpast_in_airflow_when_creating_forecasting_model_pipeline/)
 - [Using pip-tools to manage project dependencies in Python](https://www.xboard.dev/posts/2023_07_20_using_pip_tools_to_manage_python_project_dependencies/)
 - [Migrating my blog from fastpages to Quarto](https://www.xboard.dev/posts/2023_07_17_migrating_from_fastpages_to_quarto/)
+- [Interrupted Time Series &lpar;ITS&rpar; in Python](https://www.xboard.dev/posts/2020_01_01_interrupted-time-series-python-part-I/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
